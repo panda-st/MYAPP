@@ -1,0 +1,10 @@
+{
+  "smtp_server": "",
+  "smtp_port": 587,
+  "email_sender": "",
+  "email_password": "",
+  "low_stock_threshold": 5,
+  "auto_backup": true,
+  "backup_interval_hours": 24,
+  "currency_rate": 10.5
+}

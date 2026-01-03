@@ -1,0 +1,153 @@
+2025-09-05 23:16:10,551 - root - ERROR - Error in update_chart: 'PySide6.QtWidgets.QBoxLayout.addWidget' called with wrong argument types:
+  PySide6.QtWidgets.QBoxLayout.addWidget(FigureCanvasQTAgg)
+Supported signatures:
+  PySide6.QtWidgets.QBoxLayout.addWidget(arg__1: PySide6.QtWidgets.QWidget, /, stretch: int | None = None, alignment: PySide6.QtCore.Qt.AlignmentFlag = Default(Qt.Alignment))
+2025-09-05 23:16:35,695 - root - ERROR - Error in add_product: type object 'PySide6.QtWidgets.QComboBox' has no attribute 'CompletionMode'
+2025-09-05 23:17:51,364 - root - ERROR - Error saving Excel file datawtl\logs_movements.xlsx: property 'book' of 'OpenpyxlWriter' object has no setter
+2025-09-05 23:40:30,192 - root - ERROR - Error in update_chart: 'PySide6.QtWidgets.QBoxLayout.addWidget' called with wrong argument types:
+  PySide6.QtWidgets.QBoxLayout.addWidget(FigureCanvasQTAgg)
+Supported signatures:
+  PySide6.QtWidgets.QBoxLayout.addWidget(arg__1: PySide6.QtWidgets.QWidget, /, stretch: int | None = None, alignment: PySide6.QtCore.Qt.AlignmentFlag = Default(Qt.Alignment))
+2025-09-05 23:41:30,250 - root - ERROR - Error in add_product: type object 'PySide6.QtWidgets.QComboBox' has no attribute 'CompletionMode'
+2025-09-08 22:22:54,549 - root - ERROR - Error in update_chart: 'PySide6.QtWidgets.QBoxLayout.addWidget' called with wrong argument types:
+  PySide6.QtWidgets.QBoxLayout.addWidget(FigureCanvasQTAgg)
+Supported signatures:
+  PySide6.QtWidgets.QBoxLayout.addWidget(arg__1: PySide6.QtWidgets.QWidget, /, stretch: int | None = None, alignment: PySide6.QtCore.Qt.AlignmentFlag = Default(Qt.Alignment))
+2025-09-08 22:23:26,237 - root - ERROR - Error in add_product: type object 'PySide6.QtWidgets.QComboBox' has no attribute 'CompletionMode'
+2025-09-08 22:26:37,695 - root - ERROR - Error in add_product: type object 'PySide6.QtWidgets.QComboBox' has no attribute 'CompletionMode'
+2025-09-08 22:27:53,227 - root - ERROR - Error in update_chart: MainWindow.update_chart() takes 1 positional argument but 2 were given
+2025-09-08 22:29:23,008 - root - ERROR - Error in update_chart: MainWindow.update_chart() takes 1 positional argument but 2 were given
+2025-09-08 23:04:53,807 - root - ERROR - Error in update_chart: 'PySide6.QtWidgets.QBoxLayout.addWidget' called with wrong argument types:
+  PySide6.QtWidgets.QBoxLayout.addWidget(FigureCanvasQTAgg)
+Supported signatures:
+  PySide6.QtWidgets.QBoxLayout.addWidget(arg__1: PySide6.QtWidgets.QWidget, /, stretch: int | None = None, alignment: PySide6.QtCore.Qt.AlignmentFlag = Default(Qt.Alignment))
+2025-09-08 23:05:08,918 - root - ERROR - Error in add_product: type object 'PySide6.QtWidgets.QComboBox' has no attribute 'CompletionMode'
+2025-09-08 23:52:33,950 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 177, in wrapper
+    return func(*args, **kwargs)
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 2007, in add_product
+    ("Code WBS", HierarchicalComboBox(WBS_HIERARCHY)),
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 404, in __init__
+    self.completer().setCompletionMode(QCompleter.CompletionMode.PopupCompletion)
+                                       ^^^^^^^^^^
+NameError: name 'QCompleter' is not defined. Did you mean: 'completer'?
+2025-09-09 00:07:37,585 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 2012, in add_product
+    ("Emplacement", QComboBox(LOCATIONS)),
+                    ~~~~~~~~~^^^^^^^^^^^
+TypeError: 'PySide6.QtWidgets.QComboBox.__init__' called with wrong argument types:
+  PySide6.QtWidgets.QComboBox.__init__(list)
+Supported signatures:
+  PySide6.QtWidgets.QComboBox.__init__(parent: PySide6.QtWidgets.QWidget | None = None, *, editable: bool | None = None, count: int | None = None, currentText: str | None = None, currentIndex: int | None = None, currentData: typing.Any | None = None, maxVisibleItems: int | None = None, maxCount: int | None = None, insertPolicy: PySide6.QtWidgets.QComboBox.InsertPolicy | None = None, sizeAdjustPolicy: PySide6.QtWidgets.QComboBox.SizeAdjustPolicy | None = None, minimumContentsLength: int | None = None, iconSize: PySide6.QtCore.QSize | None = None, placeholderText: str | None = None, duplicatesEnabled: bool | None = None, frame: bool | None = None, modelColumn: int | None = None, labelDrawingMode: PySide6.QtWidgets.QComboBox.LabelDrawingMode | None = None)
+2025-09-13 09:25:36,858 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 2000, in add_product
+    ("Emplacement", QComboBox(LOCATIONS)),
+                    ~~~~~~~~~^^^^^^^^^^^
+TypeError: 'PySide6.QtWidgets.QComboBox.__init__' called with wrong argument types:
+  PySide6.QtWidgets.QComboBox.__init__(list)
+Supported signatures:
+  PySide6.QtWidgets.QComboBox.__init__(parent: PySide6.QtWidgets.QWidget | None = None, *, editable: bool | None = None, count: int | None = None, currentText: str | None = None, currentIndex: int | None = None, currentData: typing.Any | None = None, maxVisibleItems: int | None = None, maxCount: int | None = None, insertPolicy: PySide6.QtWidgets.QComboBox.InsertPolicy | None = None, sizeAdjustPolicy: PySide6.QtWidgets.QComboBox.SizeAdjustPolicy | None = None, minimumContentsLength: int | None = None, iconSize: PySide6.QtCore.QSize | None = None, placeholderText: str | None = None, duplicatesEnabled: bool | None = None, frame: bool | None = None, modelColumn: int | None = None, labelDrawingMode: PySide6.QtWidgets.QComboBox.LabelDrawingMode | None = None)
+2025-09-13 09:26:26,575 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 2000, in add_product
+    ("Emplacement", QComboBox(LOCATIONS)),
+                    ~~~~~~~~~^^^^^^^^^^^
+TypeError: 'PySide6.QtWidgets.QComboBox.__init__' called with wrong argument types:
+  PySide6.QtWidgets.QComboBox.__init__(list)
+Supported signatures:
+  PySide6.QtWidgets.QComboBox.__init__(parent: PySide6.QtWidgets.QWidget | None = None, *, editable: bool | None = None, count: int | None = None, currentText: str | None = None, currentIndex: int | None = None, currentData: typing.Any | None = None, maxVisibleItems: int | None = None, maxCount: int | None = None, insertPolicy: PySide6.QtWidgets.QComboBox.InsertPolicy | None = None, sizeAdjustPolicy: PySide6.QtWidgets.QComboBox.SizeAdjustPolicy | None = None, minimumContentsLength: int | None = None, iconSize: PySide6.QtCore.QSize | None = None, placeholderText: str | None = None, duplicatesEnabled: bool | None = None, frame: bool | None = None, modelColumn: int | None = None, labelDrawingMode: PySide6.QtWidgets.QComboBox.LabelDrawingMode | None = None)
+2025-09-13 09:45:29,569 - root - ERROR - Error in update_chart
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+TypeError: MainWindow.update_chart() takes 1 positional argument but 2 were given
+2025-09-13 09:54:00,601 - root - ERROR - Error in update_chart
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+TypeError: MainWindow.update_chart() takes 1 positional argument but 2 were given
+2025-09-13 21:10:39,728 - root - ERROR - Error in update_chart
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+TypeError: MainWindow.update_chart() takes 1 positional argument but 2 were given
+2025-09-30 13:23:34,963 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2025-09-30 13:23:42,304 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\PANDA\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2025-11-25 11:49:48,102 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 16:58:12,950 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 16:58:43,885 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 16:58:48,212 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 16:58:58,017 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 17:00:46,024 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 17:00:54,065 - root - ERROR - Error in filter_products
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: MainWindow.filter_products() takes 1 positional argument but 2 were given
+2026-01-03 17:01:40,480 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 2060, in add_product
+    product_data[field_name] = field_widget.text()
+                               ^^^^^^^^^^^^^^^^^
+AttributeError: 'HierarchicalComboBox' object has no attribute 'text'
+2026-01-03 17:01:55,542 - root - ERROR - Error in add_product
+Traceback (most recent call last):
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 179, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\user\Desktop\myapp\GStock_WTL.py", line 2060, in add_product
+    product_data[field_name] = field_widget.text()
+                               ^^^^^^^^^^^^^^^^^
+AttributeError: 'HierarchicalComboBox' object has no attribute 'text'
